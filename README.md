@@ -1,6 +1,7 @@
 # Brave Story: New Traveler — Traducción al castellano
 
 [![Invítame a un café en Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanderohan)
+Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en Castellano](https://parchesencastellano.com/traducciones/psp/brave-story-new-traveler)**.
 
 Traducción al **castellano de España** de *Brave Story: New Traveler* para PSP, a partir de la edición estadounidense en inglés. Tatsuya emprende un viaje por Visión para cambiar el destino de su amiga Miki.
 
